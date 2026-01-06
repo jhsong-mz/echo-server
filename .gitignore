@@ -1,0 +1,60 @@
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+/bin
+
+### websquare ###
+_websquare_/
+_wpack_/
+src/main/resources/neg/app/_wpack_/
+
+### javadoc ###
+/javadoc/**
+/javadocs/**
+/doc/**
+/docs/**
+/*.log
+*.log
+/.temp-*.txt
+.temp-*.txt
+.pmd
+/.pmd
+.ruleset
+/.ruleset
+
+### maven dependency plugin ###
+/dependencies/**
+
+
+## node_modules
+/node_modules/**

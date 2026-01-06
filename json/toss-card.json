@@ -1,0 +1,134 @@
+{
+  "discountCards": [
+    {
+      "companyCode": "33",
+      "issuerCode": "33",
+      "discountCode": "12860",
+      "dueDate": "2025-12-31",
+      "minimumPaymentAmount": 1000,
+      "maximumPaymentAmount": 99999999,
+      "balance": 1000000,
+      "discountAmount": 500,
+      "currency": "ENG"
+    }
+  ],
+  "interestFreeCards": [
+    {
+      "companyCode": "11",
+      "issuerCode": "11",
+      "dueDate": "2025-12-31",
+      "installmentFreeMonths": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "minimumPaymentAmount": 50000,
+      "currency": "KRW"
+    },
+    {
+      "companyCode": "31",
+      "issuerCode": "31",
+      "dueDate": "2025-12-31",
+      "installmentFreeMonths": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minimumPaymentAmount": 50000,
+      "currency": "KRW"
+    },
+    {
+      "companyCode": "33",
+      "issuerCode": "33",
+      "dueDate": "2025-12-31",
+      "installmentFreeMonths": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minimumPaymentAmount": 50000,
+      "currency": "KRW"
+    },
+    {
+      "companyCode": "35",
+      "issuerCode": "35",
+      "dueDate": "2025-12-31",
+      "installmentFreeMonths": [
+        2,
+        3
+      ],
+      "minimumPaymentAmount": 50000,
+      "currency": "KRW"
+    },
+    {
+      "companyCode": "36",
+      "issuerCode": "36",
+      "dueDate": "2025-12-31",
+      "installmentFreeMonths": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minimumPaymentAmount": 50000,
+      "currency": "KRW"
+    },
+    {
+      "companyCode": "41",
+      "issuerCode": "41",
+      "dueDate": "2025-12-31",
+      "installmentFreeMonths": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minimumPaymentAmount": 50000,
+      "currency": "KRW"
+    },
+    {
+      "companyCode": "46",
+      "issuerCode": "46",
+      "dueDate": "2025-12-31",
+      "installmentFreeMonths": [
+        2,
+        3
+      ],
+      "minimumPaymentAmount": 50000,
+      "currency": "KRW"
+    },
+    {
+      "companyCode": "71",
+      "issuerCode": "71",
+      "dueDate": "2025-12-31",
+      "installmentFreeMonths": [
+        2,
+        3,
+        4
+      ],
+      "minimumPaymentAmount": 50000,
+      "currency": "KRW"
+    },
+    {
+      "companyCode": "91",
+      "issuerCode": "91",
+      "dueDate": "2025-12-31",
+      "installmentFreeMonths": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minimumPaymentAmount": 50000,
+      "currency": "KRW"
+    }
+  ]
+}
